@@ -335,6 +335,8 @@ class LabelQueryHead(nn.Module):
 
 from positional_encodings.torch_encodings import PositionalEncoding2D, Summer
 from einops import rearrange
+import utils.transport
+import utils.session
 NORM_EPS = 1e-5
 
 class Block(nn.Module):
